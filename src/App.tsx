@@ -32,11 +32,11 @@ type View = "home" | "read" | "guide" | "contact";
 
 const monthlySpotlight = {
   year: 2026,
-  month: 9,
+  month: 11,
   entryYear: 2026,
-  entryMonth: 9,
-  title: "DeepSeek-V4.1-Flash",
-  highlights: ["多模态 MoE 架构", "原生图文处理", "最高 1M 上下文"],
+  entryMonth: 11,
+  title: "Hy4",
+  highlights: ["770B MoE，49B 激活", "图文输入与百万上下文", "长程工具执行"],
 };
 
 const routeFromHash = (): View => {
